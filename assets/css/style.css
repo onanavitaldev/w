@@ -1,9 +1,20 @@
+@font-face {
+  font-family: 'Millik';
+  src: url('../fonts/Millik.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
 body {
     font-family: 'Poppins', sans-serif;
     background-color: #FBFBFA;
     color: #1A1A1A;
     overflow-x: hidden;
     cursor: default;
+}
+
+.font-millik {
+  font-family: 'Millik', sans-serif;
 }
 
 .font-display {
